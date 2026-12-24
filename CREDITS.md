@@ -1,11 +1,21 @@
 # 3D-Assets
+- BloxBits, kostenlose Pakete (bloxbits/: Food, Farm, School, Office …) – https://bloxbits.itch.io; im Spiel erlaubt, die Dateien selbst
+  dürfen nicht weitergegeben werden und fehlen deshalb im Repo
 - KayKit Restaurant Bits, Furniture Bits – Kay Lousberg, CC0 (www.kaylousberg.com)
+- KayKit (kaykit/) – Kay Lousberg, CC0 (kaylousberg.itch.io): Resource Bits (Decke, Handtuch), Forest Nature Pack (Bäume,
+  Büsche, Gras), Mixed Bag 1 (Gitarre, Stoffhuhn, Zauberwürfel), Halloween Bits (Knochen,
+  Laterne am Pfosten). towel_striped.scn ist ein Teil von Textiles_Stack_Large_Colored aus Resource Bits
+- BloxBits (bloxbits/, nicht im Repo: darf nur im fertigen Spiel weitergegeben werden) – bloxbits.itch.io, kostenlose Fassungen:
+  Cartoon Farm, Beach, School, Office, Christmas, RPG Starter Kit, Food und Stylized Nature Pack
+- Bilder in den Rahmen und Spiegelglas (house/bilder.png, spiegel.png) – selbst gezeichnet (docs/bilder.svg)
 - Food Kit 2.0, Furniture Kit 2.0 (Hängelampe, Pflanzen, Toaster, Radio, Regal in kfurn/) – Kenney, CC0 (www.kenney.nl)
 - Stylized Nature MegaKit (Garten vor den Fenstern, nature/) – Quaternius, CC0 (quaternius.com)
 - Ultimate Food Pack (ChickenLeg) – Quaternius, CC0 laut OpenGameArt (das ZIP enthält keine Lizenzdatei)
 - Cucumber (extra/cucumber.glb) – Quaternius, CC0 (https://poly.pizza/m/nyGEAKs590)
 - Garlic (extra/garlic.glb) – Poly by Google, CC BY 3.0 (https://poly.pizza/m/0obkpR0BuEa)
 - Toast (extra/toast.glb) – Jarlan Perez, CC BY 3.0 (https://poly.pizza/m/aFOkRViyHxw)
+- kitchen/*.res: Modelle aus den hier genannten Paketen (KayKit, Kenney, Quaternius, Poly by Google), umgefärbt und weicher schattiert
+  (Herkunft je Datei: tools/kitchen_packs.gd)
 - Jar (extra/jar_glass.glb) – Poly by Google, CC BY 3.0 (https://poly.pizza/m/0mqjLo6Zuu1)
 
 # Das Haus (house/), einzelne Modelle von poly.pizza
@@ -57,6 +67,7 @@ gleich laut ausgesteuert; sonst unverändert.
 - Adding salt, Cut & peel a pumpkin – TinyWorlds, CC0 (https://opengameart.org/content/adding-salt,
   https://opengameart.org/content/cut-peel-a-pumpkin): shake, chop_2
 - radio_loop – eigene kleine Melodie, selbst erzeugt
+- ring (Wecker) – selbst erzeugt
 
 # Schriften (Lizenzen in ../fonts)
 - M PLUS Rounded 1c – The M+ FONTS Project Authors, SIL Open Font License 1.1
